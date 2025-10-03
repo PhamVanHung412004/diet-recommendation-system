@@ -263,8 +263,8 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 ## 📞 Contact
 
-- **Author**: [Your Name]
-- **Email**: [your.email@example.com]
+- **Author**: [Phạm Văn Hùng]
+- **Email**: [phamhung412004@gmail.com]
 - **Project Link**: [https://github.com/yourusername/diet-recommendation-system](https://github.com/yourusername/diet-recommendation-system)
 
 ## 🙏 Acknowledgments
